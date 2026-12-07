@@ -1,37 +1,32 @@
 # Ayo Pervez Khan
 
-**Senior AI Product Manager** · MBA · PMP® · CSPO® · CTFL® · Innisfil, ON (US Eastern)
+**Senior AI Product Manager** · MBA · PMP® · CSPO® · CTFL®  
+Innisfil, ON · US Eastern · [Portfolio](https://novastaris.ai/ayo-khan) · [NovaStaris](https://novastaris.ai) · [LinkedIn](https://www.linkedin.com/in/ayo-khan-mba-pmp-cspo-ctfl-55a34444/) · [Email](mailto:ayokhan2006@gmail.com)
 
-I ship **AI-native products and agents** (voice, chat, automation) from jobs-to-be-done through PRD, launch, and production quality. I use AI every day as a PM — and I check the output before I trust it.
+Open to **Senior AI PM**, **Conversational AI PM**, and **LLM / GenAI product** roles.
 
-## Public links (share these)
+I ship AI-native products and agents from jobs-to-be-done through PRD, launch, and production quality. I use AI every day as a PM — and I check the output before I trust it.
 
-- **Portfolio:** [novastaris.ai/ayo-khan](https://novastaris.ai/ayo-khan)
-- **Live product:** [NovaStaris](https://novastaris.ai)
-- **LinkedIn:** [ayo-khan](https://www.linkedin.com/in/ayo-khan-mba-pmp-cspo-ctfl-55a34444/)
-- **Email:** [ayokhan2006@gmail.com](mailto:ayokhan2006@gmail.com)
+## Proof
 
-The NovaStaris app source is **private**. The work sample is the live product and the portfolio page, not this GitHub file tree.
+| | |
+| --- | --- |
+| **14+ years** | shipping enterprise and consumer product |
+| **1.6M customers** | Enercare (Senior Product Manager) |
+| **110+ agents** | on COMPASS daily after Launch 1 |
+| **0 P1/P2** | production tickets at COMPASS launch |
+| **Live SaaS** | [novastaris.ai](https://novastaris.ai) — founder & AI PM |
 
-## Work
+## Selected work
 
-### Senior Product Manager — [Enercare](https://www.enercare.ca/) (2021 – present)
-Product for a utility with **1.6M+ customers**.
+**Enercare — Senior Product Manager (2021 – present)**  
+Agents swivelled across Salesforce, Clarify, and Zuora; offer math was wrong and new offers took 10+ weeks. I shipped COMPASS Launch 1 (one desktop, rules as configuration), production voice/chat agents (Vapi, N8N), and a 1.6M-customer billing migration onto Zuora. Result: ~17K interactions, 0 P1/P2, offer changes in days not months.
 
-- **COMPASS Launch 1:** unified retention desktop for **110+ agents**; ~17K interactions; **0 P1/P2** tickets; offer logic moved from code to configuration.
-- **Project Billy:** Enbridge → Enercare billing migration of **1.6M customers** onto Zuora.
-- **Production AI agents:** voice (**Vapi**) and chat (**N8N**) replacing legacy call flows.
-- **My Account** 0→1 self-service; **Project Maple** CRM cutover.
+**NovaStaris — Founder & AI PM (2024 – present)**  
+Traders juggled separate tools with no loop to improve AI quality. I shipped a 0→1 AI trading workspace (JTBD, RAG, evals, Stripe, feature flags). Source is private; the work sample is the [live product](https://novastaris.ai) and the [portfolio](https://novastaris.ai/ayo-khan).
 
-### Founder & AI PM — [NovaStaris](https://novastaris.ai) (2024 – present)
-0→1 AI trading intelligence SaaS (web + Google Play): discovery, futures, forex, prediction markets.
-
-- JTBD and Pro/VIP roadmap; AI analysis, wallet tracking, bots, evals, RAG, feature-flagged releases.
-- Stripe, PostHog, Vercel production.
-
-### Earlier
-Mackenzie Health (Canada’s first SMART Hospital) · CB2 Insights · Cancer Care Ontario (programs serving 14M residents).
+**Earlier** — Mackenzie Health (Canada’s first SMART Hospital) · CB2 Insights · Cancer Care Ontario (14M residents).
 
 ## How I work
 
-JTBD · PRDs · MVPs · backlog & release planning · RAG · evals · agent guardrails · Claude / Cursor · Figma · JIRA · Vercel
+JTBD · PRDs · MVPs · roadmap · evals · RAG · agent guardrails · Claude / Cursor · Figma · JIRA · Vercel
