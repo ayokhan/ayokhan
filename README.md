@@ -1,7 +1,7 @@
 # Ayo Pervez Khan
 
 **Senior AI Product Manager** · MBA · PMP® · CSPO® · CTFL®  
-Innisfil, ON · US Eastern · [Portfolio](https://novastaris.ai/ayo-khan) · [NovaStaris](https://novastaris.ai) · [LinkedIn](https://www.linkedin.com/in/ayo-khan-mba-pmp-cspo-ctfl-55a34444/) · [Email](mailto:ayokhan2006@gmail.com)
+Greater Toronto Area, ON · US Eastern · [Portfolio](https://novastaris.ai/ayo-khan) · [NovaStaris](https://novastaris.ai) · [LinkedIn](https://www.linkedin.com/in/ayo-khan-mba-pmp-cspo-ctfl-55a34444/) · [Email](mailto:ayokhan2006@gmail.com)
 
 Open to **Senior AI PM**, **Conversational AI PM**, and **LLM / GenAI product** roles.
 
