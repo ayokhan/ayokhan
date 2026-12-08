@@ -25,7 +25,10 @@ Agents swivelled across Salesforce, Clarify, and Zuora; offer math was wrong and
 **NovaStaris — Founder & AI PM (2024 – present)**  
 Traders juggled separate tools with no loop to improve AI quality. I shipped a 0→1 AI trading workspace (JTBD, RAG, evals, Stripe, feature flags). Source is private; the work sample is the [live product](https://novastaris.ai) and the [portfolio](https://novastaris.ai/ayo-khan).
 
-**Earlier** — Mackenzie Health (Canada’s first SMART Hospital) · CB2 Insights · Cancer Care Ontario (14M residents).
+**Skylight Health Group (CB2 Insights) — Senior Product Manager / QE Manager (2018 – 2020)**  
+Owned product and release quality for 6 healthcare SaaS platforms (200+ providers). CI/CD cut deploy cycles ~70%.
+
+**Earlier** — Mackenzie Health (Canada’s first SMART Hospital) · Cancer Care Ontario (14M residents).
 
 ## How I work
 
